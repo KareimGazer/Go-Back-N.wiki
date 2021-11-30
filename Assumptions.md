@@ -11,3 +11,8 @@ produced(This restriction, too, will be dropped later.)
 -  machines do not crash. That is, these protocols deal with
 communication errors, but not the problems caused by computers crashing and
 rebooting.
+- We will assume that there exist suitable library procedures
+_to_physical_layer_ to send a frame and _from_physical_layer_ to receive a frame.
+These procedures compute and append or check the checksum (which is usually
+done in hardware) so that **we do not need to worry about it as part of the protocols**
+**we develop in this section.**
