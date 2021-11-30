@@ -16,6 +16,6 @@ _to_physical_layer_ to send a frame and _from_physical_layer_ to receive a frame
 These procedures compute and append or check the checksum (which is usually
 done in hardware) so that **we do not need to worry about it as part of the protocols**
 **we develop in this section.**
-_ In most of the protocols, we assume that the channel is unreliable and loses
+- In most of the protocols, we assume that the channel is unreliable and loses
 entire frames upon occasion.
 
